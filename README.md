@@ -8,15 +8,15 @@ Creating thoughtful digital experiences through research, design systems, and mo
 
 <p>
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://www.chandrasekharkolluru.com">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white"/>
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/kolluru-chandra-sekhar/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:chandrasekharkolluru23@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
 
